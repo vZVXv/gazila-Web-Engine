@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vZVXv/gazila-Web-Engine/refs/heads/main/logo.jpg" alt="Banner" width="1000">
+</p>
+
 # 🚐 Газила — Web Engine
 
 Веб-порт классической J2ME-игры **«Газила»** на чистом JavaScript (Canvas 2D + Web Audio MIDI) со встроенным лаунчером, поддержкой до 120 FPS, широким экраном 16:9 и модульной системой модов.
