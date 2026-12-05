@@ -1,0 +1,12 @@
+{
+  "mods": [
+    "bugfixes",
+    "optimization",
+    "pc-controls",
+    "widescreen-16-9",
+    "zvx-ui",
+    "debug-telemetry",
+    "turbo-gazel",
+    "rich-start"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "rich-start",
+  "name": "Стартовый капитал +50 000",
+  "version": "1.0",
+  "author": "Gazila Web SDK",
+  "description": "Выдаёт 50 000 в начале новой сессии, чтобы сразу тестировать тюнинг и закрытые районы.",
+  "enabled": false,
+  "strings": {
+    "52": "ЗАГРУЗКА (MOD)..."
+  },
+  "script": "mod.js"
+}

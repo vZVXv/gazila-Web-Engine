@@ -1,0 +1,9 @@
+{
+  "id": "optimization",
+  "name": "Оптимизация рендера и 60–120 FPS",
+  "version": "1.0",
+  "author": "Gazila Web Patch",
+  "description": "Запекает карту района в 1 слой, кэширует шрифты и повороты авто, ускоряет физику c.class без BigInt/GC и стабилизирует камеру для 30/60/120 FPS.",
+  "enabled": true,
+  "script": "mod.js"
+}

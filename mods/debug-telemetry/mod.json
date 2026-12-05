@@ -1,0 +1,9 @@
+{
+  "id": "debug-telemetry",
+  "name": "Дебаг-инспектор рендера (F8)",
+  "version": "1.0",
+  "author": "Gazila Web SDK",
+  "description": "Собирает телеметрию текстур, клипов, OOB-спрайтов, ошибок drawImage и даёт переключатели 6 частей оптимизации (кнопка F8).",
+  "enabled": false,
+  "script": "mod.js"
+}
